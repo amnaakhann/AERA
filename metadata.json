@@ -1,0 +1,8 @@
+
+{
+  "name": "AERA - Industrial RAG & Agent Console",
+  "description": "A sophisticated industrial management platform featuring RAG-powered technical documentation search and agentic equipment diagnostics using Gemini 3.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

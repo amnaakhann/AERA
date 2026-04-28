@@ -2,7 +2,6 @@
 
 A sophisticated industrial management platform featuring RAG-powered technical documentation search and agentic equipment diagnostics powered by **Groq**.
 
-![GHBanner](https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6)
 
 ## Architecture Overview
 
